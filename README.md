@@ -24,4 +24,4 @@ Screenshots show the English interface with fictional sample data.
 
 ## Android release
 
-Download the APK from [Releases](https://github.com/CoffeeForCoffee/Quest-Notes-Task-Manager/releases/latest). You need access to this private repository to download it.
+Download the APK from [Releases](https://github.com/CoffeeForCoffee/Quest-Notes-Task-Manager-App/releases/latest). You need access to this private repository to download it.
