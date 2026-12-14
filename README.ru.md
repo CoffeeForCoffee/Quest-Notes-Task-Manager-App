@@ -2,7 +2,7 @@
 
 # Quest Notes Task Manager
 
-Quest Notes — Android-планировщик задач и заметок с личными наградами. За выполненные дела начисляются опыт и монеты, которые можно потратить на награды, придуманные тобой.
+Quest Notes - Android-планировщик задач и заметок с личными наградами. За выполненные дела начисляются опыт и монеты, которые можно потратить на награды, придуманные тобой.
 
 <img src="docs/preview.png" width="300" alt="Превью Quest Notes">
 
@@ -24,4 +24,4 @@ Quest Notes — Android-планировщик задач и заметок с �
 
 ## Релиз для Android
 
-APK доступен в [разделе релизов](https://github.com/CoffeeForCoffee/Quest-Notes-Task-Manager/releases/latest). Для скачивания нужен доступ к этому приватному репозиторию.
+APK доступен в [разделе релизов](https://github.com/CoffeeForCoffee/Quest-Notes-Task-Manager-App/releases/latest). Для скачивания нужен доступ к этому приватному репозиторию.
